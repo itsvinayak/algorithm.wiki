@@ -19,7 +19,7 @@ These implementations are for learning purposes.
 
 ## Blog/Docs :
 
-[Sum of All Subset XOR Totals](/Docs/Sum_of_All_Subset_XOR_Totals.md)
+[Sum of All Subset XOR Totals](https://github.com/itsvinayak/algorithm/blob/master/Docs/Sum_of_All_Subset_XOR_Totals.md)
 
 ## Contribution Guidelines
 Read our [Contribution Guidelines](CONTRIBUTING.md) before you contribute.
